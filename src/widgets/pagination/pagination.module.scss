@@ -1,0 +1,37 @@
+@use "@/shared/variables";
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+.Pagination {
+  width: min-content;
+  max-height: 40px;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  list-style: none;
+
+  &__Item {
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: variables.$ubuntu-font;
+    font-weight: 700;
+    color: #9ca3af;
+    text-decoration: none;
+
+    &_dot {
+      font-family: "Work Sans", sans-serif;
+    }
+
+    &_active {
+      border-radius: 7px;
+      background: variables.$blue;
+      color: variables.$white;
+    }
+  }
+}

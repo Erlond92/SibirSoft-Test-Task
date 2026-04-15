@@ -1,0 +1,19 @@
+@use '@/shared/variables';
+
+.DefaultLayout {
+  font-family: variables.$default-font;
+  font-weight: 300;
+
+  background: variables.$bg-color;
+
+  width: 100%;
+  height: calc(100% - 103px);
+  padding: 26px 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  align-items: center;
+  justify-content: flex-start;
+  margin-top: 103px;
+  position: absolute;
+}

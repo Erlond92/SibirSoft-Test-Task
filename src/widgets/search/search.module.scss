@@ -1,0 +1,47 @@
+@use "@/shared/variables";
+
+$pla-search-color: #616b8a;
+$text-search-color: #192755;
+
+.Search {
+  max-width: 1200px;
+  border-radius: 8px;
+  width: 100%;
+  max-height: 40px;
+  height: 100%;
+  padding: 8px 12px;
+  background-color: variables.$white;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+
+  color: $text-search-color;
+  font-family: variables.$montserrat-font;
+  font-weight: 600;
+  font-size: 18px;
+  caret-color: variables.$blue;
+
+  &_focus {
+    border: 1px solid variables.$blue;
+  }
+
+  &__Icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  &__Input {
+    border: none;
+    width: 100%;
+
+    &::placeholder {
+      color: $pla-search-color;
+    }
+
+    &:focus {
+      outline: none;
+    }
+  }
+}

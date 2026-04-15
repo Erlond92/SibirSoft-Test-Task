@@ -1,0 +1,63 @@
+@use "@/shared/variables";
+
+.LigaList {
+  width: 100%;
+  max-width: 1221px;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 27px;
+  overflow: scroll;
+
+  &::-webkit-scrollbar{
+    display: none;
+  }
+}
+
+.LigaItem {
+  cursor: pointer;
+  width: 285px;
+  height: 298px;
+  border-radius: 7px;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 16.45px;
+  gap: 23.53px;
+  text-decoration: none;
+  color: black;
+
+  &_text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12.27px;
+  }
+
+  img {
+    width: 192.22px;
+    height: 192.22px;
+  }
+
+  h4, h5 {
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    font-weight: 200;
+    font-family: variables.$default-font;
+  }
+
+  h4 {
+    font-size: 20px;
+  }
+
+  h5 {
+    font-size: 14px;
+  }
+ }
