@@ -1,4 +1,6 @@
-const API_BASE = '/football-api';
+const API_BASE = import.meta.env.PROD
+	? 'https://api.football-data.org/v4'
+	: '/football-api';
 
 export const apiFetch = async <T>(
 	endpoint: string,

@@ -12,6 +12,7 @@ export default defineConfig(({ mode }) => {
         "@": resolve(__dirname, "./src"),
       },
     },
+    base: 'https://erlond92.github.io/SibirSoft-Test-Task/',
     server: {
       port: 5173,
       proxy: {
